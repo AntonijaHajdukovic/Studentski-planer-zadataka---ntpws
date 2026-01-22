@@ -1,0 +1,6 @@
+﻿Ime i Prezime: Antonija Hajduković
+Predmet: Napredne tehnike programiranja web servisa
+Naziv projekta: Studentski planer zadataka
+
+GitHub: https://github.com/AntonijaHajdukovic/Studentski-planer--ntpws
+YouTube: https://www.youtube.com/watch?v=ftTJEuLTrp0
