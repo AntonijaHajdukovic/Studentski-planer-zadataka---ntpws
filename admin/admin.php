@@ -12,7 +12,7 @@ if(!isset($_SESSION['role']) || $_SESSION['role'] != 'admin') {
     </div>
 </div>
 <?php
-$view = $_GET['view'] ?? '';
-if($view == 'users') include("users.php");
-else if($view == 'tasks') include("tasks.php");
+$action = $_GET['action'] ?? '';
+if($action == 'users') include("users.php");
+else if($action == 'tasks') include("tasks.php");
 ?>
